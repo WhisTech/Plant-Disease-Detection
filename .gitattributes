@@ -1,0 +1,2 @@
+# Track PyTorch model checkpoints with Git LFS (checkpoint size ~78.02 MB exceeds GitHub's 50 MB recommended threshold)
+*.pth filter=lfs diff=lfs merge=lfs -text
