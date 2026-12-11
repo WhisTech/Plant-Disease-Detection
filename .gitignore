@@ -1,0 +1,42 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter & Colab temporary files
+.ipynb_checkpoints/
+*.tmp
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets & temporary downloaded data (do not commit raw datasets)
+data/
+datasets/
+PlantDoc-Dataset/
+PlantWild*/
+*.parquet
+*.zip
+*.tar.gz
+
+# Logs & temporary outputs
+*.log
+plantdoc_evaluation_results.csv
